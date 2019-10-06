@@ -1,0 +1,1 @@
+The project documentation is tracked in the git repository: [https://github.com/danko-david/uartbus/blob/master/doc/index.md](index.md)
